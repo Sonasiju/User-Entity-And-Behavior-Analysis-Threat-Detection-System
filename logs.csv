@@ -1,0 +1,7 @@
+username,time,action
+sona,09:00,login
+sona,09:05,open_file
+sona,03:00,download
+alex,10:00,login
+alex,10:15,upload
+alex,23:50,download

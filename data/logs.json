@@ -1,0 +1,1319 @@
+[
+  {
+    "timestamp": "2026-06-05T01:00:00",
+    "user_id": "alice",
+    "action": "file_read",
+    "resource": "C:/FINANCE/payroll_2026.xlsx",
+    "source_ip": "45.33.32.156",
+    "data_mb": 24.14,
+    "hour_of_day": 1,
+    "is_working_hours": false,
+    "risk_score": 60,
+    "risk_reasons": [
+      "outside normal working hours",
+      "unusual IP address",
+      "accessed restricted folder: C:/FINANCE/payroll_2026.xlsx"
+    ]
+  },
+  {
+    "timestamp": "2026-06-05T01:02:00",
+    "user_id": "bob",
+    "action": "file_read",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.20",
+    "hour_of_day": 1,
+    "data_mb": 123.23,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-05T01:14:00",
+    "user_id": "alice",
+    "action": "file_write",
+    "resource": "C:/HR/document.docx",
+    "source_ip": "192.168.1.10",
+    "hour_of_day": 1,
+    "data_mb": 3.53,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-05T01:54:00",
+    "user_id": "carol",
+    "action": "logout",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.30",
+    "hour_of_day": 1,
+    "data_mb": 0.66,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-05T01:55:00",
+    "user_id": "alice",
+    "action": "email_sent",
+    "resource": "C:/HR/document.docx",
+    "source_ip": "192.168.1.10",
+    "hour_of_day": 1,
+    "data_mb": 36.93,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-05T02:06:00",
+    "user_id": "bob",
+    "action": "file_write",
+    "resource": "C:/Docs/document.docx",
+    "source_ip": "192.168.1.20",
+    "hour_of_day": 2,
+    "data_mb": 240.6,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-05T03:12:00",
+    "user_id": "carol",
+    "action": "login",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.30",
+    "hour_of_day": 3,
+    "data_mb": 24.62,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-05T03:36:00",
+    "user_id": "carol",
+    "action": "email_sent",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.30",
+    "hour_of_day": 3,
+    "data_mb": 4.76,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-05T03:52:00",
+    "user_id": "carol",
+    "action": "login",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.30",
+    "hour_of_day": 3,
+    "data_mb": 8.83,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-05T04:55:00",
+    "user_id": "carol",
+    "action": "email_sent",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.30",
+    "hour_of_day": 4,
+    "data_mb": 18.26,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-05T05:00:00",
+    "user_id": "carol",
+    "action": "bulk_download",
+    "resource": "C:/CONFIDENTIAL/employee_data/",
+    "source_ip": "192.168.1.30",
+    "data_mb": 1458.01,
+    "hour_of_day": 1,
+    "is_working_hours": false,
+    "risk_score": 75,
+    "risk_reasons": [
+      "outside normal working hours",
+      "high data volume: 1458.01MB",
+      "accessed restricted folder: C:/CONFIDENTIAL/employee_data/",
+      "bulk download action"
+    ]
+  },
+  {
+    "timestamp": "2026-06-05T05:18:00",
+    "user_id": "bob",
+    "action": "login",
+    "resource": "C:/Docs/document.docx",
+    "source_ip": "192.168.1.20",
+    "hour_of_day": 5,
+    "data_mb": 52.74,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-05T06:31:00",
+    "user_id": "bob",
+    "action": "file_write",
+    "resource": "C:/Code/document.docx",
+    "source_ip": "192.168.1.20",
+    "hour_of_day": 6,
+    "data_mb": 224.42,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-05T07:22:00",
+    "user_id": "carol",
+    "action": "email_sent",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.30",
+    "hour_of_day": 7,
+    "data_mb": 10.71,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-05T08:09:00",
+    "user_id": "carol",
+    "action": "file_write",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.30",
+    "hour_of_day": 8,
+    "data_mb": 8.81,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-05T09:23:00",
+    "user_id": "alice",
+    "action": "email_sent",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.10",
+    "hour_of_day": 9,
+    "data_mb": 45.05,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-05T09:40:00",
+    "user_id": "bob",
+    "action": "login",
+    "resource": "C:/Code/document.docx",
+    "source_ip": "192.168.1.20",
+    "hour_of_day": 9,
+    "data_mb": 137.12,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-05T09:55:00",
+    "user_id": "alice",
+    "action": "logout",
+    "resource": "C:/HR/document.docx",
+    "source_ip": "192.168.1.10",
+    "hour_of_day": 9,
+    "data_mb": 20.5,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-05T10:46:00",
+    "user_id": "bob",
+    "action": "file_read",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.20",
+    "hour_of_day": 10,
+    "data_mb": 170.26,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-05T11:35:00",
+    "user_id": "alice",
+    "action": "email_sent",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.10",
+    "hour_of_day": 11,
+    "data_mb": 30.82,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-05T12:50:00",
+    "user_id": "bob",
+    "action": "logout",
+    "resource": "C:/Code/document.docx",
+    "source_ip": "192.168.1.20",
+    "hour_of_day": 12,
+    "data_mb": 94.2,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-05T13:00:00",
+    "user_id": "bob",
+    "action": "file_read",
+    "resource": "C:/Docs/document.docx",
+    "source_ip": "192.168.1.20",
+    "hour_of_day": 13,
+    "data_mb": 169.54,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-05T13:05:00",
+    "user_id": "alice",
+    "action": "email_sent",
+    "resource": "C:/HR/document.docx",
+    "source_ip": "192.168.1.10",
+    "hour_of_day": 13,
+    "data_mb": 29.71,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-05T15:00:00",
+    "user_id": "bob",
+    "action": "file_read",
+    "resource": "C:/FINANCE/payroll_2026.xlsx",
+    "source_ip": "45.33.32.156",
+    "data_mb": 40.48,
+    "hour_of_day": 15,
+    "is_working_hours": true,
+    "risk_score": 40,
+    "risk_reasons": [
+      "unusual IP address",
+      "accessed restricted folder: C:/FINANCE/payroll_2026.xlsx"
+    ]
+  },
+  {
+    "timestamp": "2026-06-05T15:14:00",
+    "user_id": "alice",
+    "action": "file_read",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.10",
+    "hour_of_day": 15,
+    "data_mb": 26.69,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-05T15:45:00",
+    "user_id": "carol",
+    "action": "file_write",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.30",
+    "hour_of_day": 15,
+    "data_mb": 2.25,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-05T16:07:00",
+    "user_id": "alice",
+    "action": "logout",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.10",
+    "hour_of_day": 16,
+    "data_mb": 34.09,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-05T16:59:00",
+    "user_id": "bob",
+    "action": "login",
+    "resource": "C:/Docs/document.docx",
+    "source_ip": "192.168.1.20",
+    "hour_of_day": 16,
+    "data_mb": 245.64,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-05T18:31:00",
+    "user_id": "alice",
+    "action": "file_write",
+    "resource": "C:/HR/document.docx",
+    "source_ip": "192.168.1.10",
+    "hour_of_day": 18,
+    "data_mb": 35.78,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-05T19:23:00",
+    "user_id": "alice",
+    "action": "logout",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.10",
+    "hour_of_day": 19,
+    "data_mb": 17.12,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-05T21:20:00",
+    "user_id": "bob",
+    "action": "email_sent",
+    "resource": "C:/Docs/document.docx",
+    "source_ip": "192.168.1.20",
+    "hour_of_day": 21,
+    "data_mb": 173.84,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-05T21:55:00",
+    "user_id": "carol",
+    "action": "login",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.30",
+    "hour_of_day": 21,
+    "data_mb": 5.64,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-05T23:07:00",
+    "user_id": "carol",
+    "action": "login",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.30",
+    "hour_of_day": 23,
+    "data_mb": 21.68,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-06T00:33:00",
+    "user_id": "carol",
+    "action": "file_write",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.30",
+    "hour_of_day": 0,
+    "data_mb": 3.71,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-06T02:00:00",
+    "user_id": "alice",
+    "action": "bulk_download",
+    "resource": "C:/CONFIDENTIAL/employee_data/",
+    "source_ip": "192.168.1.10",
+    "data_mb": 1188.86,
+    "hour_of_day": 3,
+    "is_working_hours": false,
+    "risk_score": 75,
+    "risk_reasons": [
+      "outside normal working hours",
+      "high data volume: 1188.86MB",
+      "accessed restricted folder: C:/CONFIDENTIAL/employee_data/",
+      "bulk download action"
+    ]
+  },
+  {
+    "timestamp": "2026-06-06T03:10:00",
+    "user_id": "carol",
+    "action": "email_sent",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.30",
+    "hour_of_day": 3,
+    "data_mb": 0.24,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-06T03:23:00",
+    "user_id": "carol",
+    "action": "email_sent",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.30",
+    "hour_of_day": 3,
+    "data_mb": 10.46,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-06T03:27:00",
+    "user_id": "alice",
+    "action": "logout",
+    "resource": "C:/HR/document.docx",
+    "source_ip": "192.168.1.10",
+    "hour_of_day": 3,
+    "data_mb": 15.5,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-06T04:01:00",
+    "user_id": "alice",
+    "action": "email_sent",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.10",
+    "hour_of_day": 4,
+    "data_mb": 40.1,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-06T04:18:00",
+    "user_id": "carol",
+    "action": "file_read",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.30",
+    "hour_of_day": 4,
+    "data_mb": 11.51,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-06T04:29:00",
+    "user_id": "carol",
+    "action": "file_read",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.30",
+    "hour_of_day": 4,
+    "data_mb": 9.17,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-06T04:33:00",
+    "user_id": "bob",
+    "action": "email_sent",
+    "resource": "C:/Docs/document.docx",
+    "source_ip": "192.168.1.20",
+    "hour_of_day": 4,
+    "data_mb": 79.32,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-06T04:57:00",
+    "user_id": "bob",
+    "action": "logout",
+    "resource": "C:/Docs/document.docx",
+    "source_ip": "192.168.1.20",
+    "hour_of_day": 4,
+    "data_mb": 226.47,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-06T08:14:00",
+    "user_id": "bob",
+    "action": "logout",
+    "resource": "C:/Code/document.docx",
+    "source_ip": "192.168.1.20",
+    "hour_of_day": 8,
+    "data_mb": 191.44,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-06T08:47:00",
+    "user_id": "carol",
+    "action": "email_sent",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.30",
+    "hour_of_day": 8,
+    "data_mb": 11.59,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-06T09:08:00",
+    "user_id": "carol",
+    "action": "login",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.30",
+    "hour_of_day": 9,
+    "data_mb": 20.7,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-06T09:13:00",
+    "user_id": "alice",
+    "action": "email_sent",
+    "resource": "C:/HR/document.docx",
+    "source_ip": "192.168.1.10",
+    "hour_of_day": 9,
+    "data_mb": 26.3,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-06T10:57:00",
+    "user_id": "carol",
+    "action": "login",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.30",
+    "hour_of_day": 10,
+    "data_mb": 10.91,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-06T11:30:00",
+    "user_id": "alice",
+    "action": "logout",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.10",
+    "hour_of_day": 11,
+    "data_mb": 22.3,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-06T11:32:00",
+    "user_id": "bob",
+    "action": "login",
+    "resource": "C:/Docs/document.docx",
+    "source_ip": "192.168.1.20",
+    "hour_of_day": 11,
+    "data_mb": 86.75,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-06T12:20:00",
+    "user_id": "alice",
+    "action": "file_write",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.10",
+    "hour_of_day": 12,
+    "data_mb": 3.82,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-06T12:57:00",
+    "user_id": "alice",
+    "action": "file_read",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.10",
+    "hour_of_day": 12,
+    "data_mb": 3.45,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-06T12:58:00",
+    "user_id": "carol",
+    "action": "email_sent",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.30",
+    "hour_of_day": 12,
+    "data_mb": 24.34,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-06T13:00:00",
+    "user_id": "carol",
+    "action": "file_read",
+    "resource": "C:/FINANCE/payroll_2026.xlsx",
+    "source_ip": "45.33.32.156",
+    "data_mb": 36.58,
+    "hour_of_day": 13,
+    "is_working_hours": true,
+    "risk_score": 40,
+    "risk_reasons": [
+      "unusual IP address",
+      "accessed restricted folder: C:/FINANCE/payroll_2026.xlsx"
+    ]
+  },
+  {
+    "timestamp": "2026-06-06T13:37:00",
+    "user_id": "bob",
+    "action": "logout",
+    "resource": "C:/Code/document.docx",
+    "source_ip": "192.168.1.20",
+    "hour_of_day": 13,
+    "data_mb": 107.9,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-06T13:48:00",
+    "user_id": "bob",
+    "action": "email_sent",
+    "resource": "C:/Code/document.docx",
+    "source_ip": "192.168.1.20",
+    "hour_of_day": 13,
+    "data_mb": 114.21,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-06T14:00:00",
+    "user_id": "bob",
+    "action": "bulk_download",
+    "resource": "C:/CONFIDENTIAL/employee_data/",
+    "source_ip": "192.168.1.20",
+    "data_mb": 1281.67,
+    "hour_of_day": 5,
+    "is_working_hours": false,
+    "risk_score": 75,
+    "risk_reasons": [
+      "outside normal working hours",
+      "high data volume: 1281.67MB",
+      "accessed restricted folder: C:/CONFIDENTIAL/employee_data/",
+      "bulk download action"
+    ]
+  },
+  {
+    "timestamp": "2026-06-06T14:09:00",
+    "user_id": "bob",
+    "action": "email_sent",
+    "resource": "C:/Docs/document.docx",
+    "source_ip": "192.168.1.20",
+    "hour_of_day": 14,
+    "data_mb": 154.91,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-06T14:18:00",
+    "user_id": "carol",
+    "action": "file_write",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.30",
+    "hour_of_day": 14,
+    "data_mb": 12.72,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-06T15:25:00",
+    "user_id": "alice",
+    "action": "logout",
+    "resource": "C:/HR/document.docx",
+    "source_ip": "192.168.1.10",
+    "hour_of_day": 15,
+    "data_mb": 17.54,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-06T16:09:00",
+    "user_id": "alice",
+    "action": "file_read",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.10",
+    "hour_of_day": 16,
+    "data_mb": 31.55,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-06T17:22:00",
+    "user_id": "bob",
+    "action": "email_sent",
+    "resource": "C:/Code/document.docx",
+    "source_ip": "192.168.1.20",
+    "hour_of_day": 17,
+    "data_mb": 154.65,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-06T18:26:00",
+    "user_id": "alice",
+    "action": "logout",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.10",
+    "hour_of_day": 18,
+    "data_mb": 22.34,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-06T20:57:00",
+    "user_id": "bob",
+    "action": "login",
+    "resource": "C:/Code/document.docx",
+    "source_ip": "192.168.1.20",
+    "hour_of_day": 20,
+    "data_mb": 134.1,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-06T21:31:00",
+    "user_id": "bob",
+    "action": "logout",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.20",
+    "hour_of_day": 21,
+    "data_mb": 11.73,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-06T23:26:00",
+    "user_id": "alice",
+    "action": "file_write",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.10",
+    "hour_of_day": 23,
+    "data_mb": 46.38,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-07T00:24:00",
+    "user_id": "alice",
+    "action": "file_read",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.10",
+    "hour_of_day": 0,
+    "data_mb": 21.19,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-07T00:55:00",
+    "user_id": "carol",
+    "action": "file_write",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.30",
+    "hour_of_day": 0,
+    "data_mb": 18.66,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-07T02:10:00",
+    "user_id": "carol",
+    "action": "file_read",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.30",
+    "hour_of_day": 2,
+    "data_mb": 1.2,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-07T03:57:00",
+    "user_id": "bob",
+    "action": "file_write",
+    "resource": "C:/Docs/document.docx",
+    "source_ip": "192.168.1.20",
+    "hour_of_day": 3,
+    "data_mb": 103.34,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-07T05:00:00",
+    "user_id": "bob",
+    "action": "bulk_download",
+    "resource": "C:/CONFIDENTIAL/employee_data/",
+    "source_ip": "192.168.1.20",
+    "data_mb": 1989.16,
+    "hour_of_day": 3,
+    "is_working_hours": false,
+    "risk_score": 75,
+    "risk_reasons": [
+      "outside normal working hours",
+      "high data volume: 1989.16MB",
+      "accessed restricted folder: C:/CONFIDENTIAL/employee_data/",
+      "bulk download action"
+    ]
+  },
+  {
+    "timestamp": "2026-06-07T05:04:00",
+    "user_id": "bob",
+    "action": "email_sent",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.20",
+    "hour_of_day": 5,
+    "data_mb": 150.0,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-07T05:18:00",
+    "user_id": "alice",
+    "action": "file_write",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.10",
+    "hour_of_day": 5,
+    "data_mb": 35.09,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-07T05:36:00",
+    "user_id": "bob",
+    "action": "email_sent",
+    "resource": "C:/Docs/document.docx",
+    "source_ip": "192.168.1.20",
+    "hour_of_day": 5,
+    "data_mb": 245.56,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-07T05:48:00",
+    "user_id": "alice",
+    "action": "file_write",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.10",
+    "hour_of_day": 5,
+    "data_mb": 4.3,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-07T06:00:00",
+    "user_id": "alice",
+    "action": "file_read",
+    "resource": "C:/FINANCE/payroll_2026.xlsx",
+    "source_ip": "45.33.32.156",
+    "data_mb": 12.27,
+    "hour_of_day": 6,
+    "is_working_hours": false,
+    "risk_score": 60,
+    "risk_reasons": [
+      "outside normal working hours",
+      "unusual IP address",
+      "accessed restricted folder: C:/FINANCE/payroll_2026.xlsx"
+    ]
+  },
+  {
+    "timestamp": "2026-06-07T06:34:00",
+    "user_id": "carol",
+    "action": "file_read",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.30",
+    "hour_of_day": 6,
+    "data_mb": 18.46,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-07T06:55:00",
+    "user_id": "bob",
+    "action": "email_sent",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.20",
+    "hour_of_day": 6,
+    "data_mb": 239.24,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-07T07:36:00",
+    "user_id": "alice",
+    "action": "file_read",
+    "resource": "C:/HR/document.docx",
+    "source_ip": "192.168.1.10",
+    "hour_of_day": 7,
+    "data_mb": 41.98,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-07T08:00:00",
+    "user_id": "carol",
+    "action": "bulk_download",
+    "resource": "C:/HR/all_records/",
+    "source_ip": "192.168.1.30",
+    "data_mb": 618.13,
+    "hour_of_day": 23,
+    "is_working_hours": false,
+    "risk_score": 75,
+    "risk_reasons": [
+      "outside normal working hours",
+      "high data volume: 618.13MB",
+      "accessed restricted folder: C:/HR/all_records/",
+      "bulk download action"
+    ]
+  },
+  {
+    "timestamp": "2026-06-07T08:49:00",
+    "user_id": "alice",
+    "action": "logout",
+    "resource": "C:/HR/document.docx",
+    "source_ip": "192.168.1.10",
+    "hour_of_day": 8,
+    "data_mb": 20.2,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-07T09:42:00",
+    "user_id": "bob",
+    "action": "email_sent",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.20",
+    "hour_of_day": 9,
+    "data_mb": 208.57,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-07T10:04:00",
+    "user_id": "carol",
+    "action": "logout",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.30",
+    "hour_of_day": 10,
+    "data_mb": 16.81,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-07T10:19:00",
+    "user_id": "alice",
+    "action": "logout",
+    "resource": "C:/HR/document.docx",
+    "source_ip": "192.168.1.10",
+    "hour_of_day": 10,
+    "data_mb": 12.7,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-07T11:33:00",
+    "user_id": "bob",
+    "action": "file_read",
+    "resource": "C:/Code/document.docx",
+    "source_ip": "192.168.1.20",
+    "hour_of_day": 11,
+    "data_mb": 105.5,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-07T13:10:00",
+    "user_id": "alice",
+    "action": "email_sent",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.10",
+    "hour_of_day": 13,
+    "data_mb": 0.93,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-07T14:12:00",
+    "user_id": "bob",
+    "action": "file_write",
+    "resource": "C:/Code/document.docx",
+    "source_ip": "192.168.1.20",
+    "hour_of_day": 14,
+    "data_mb": 162.29,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-07T14:16:00",
+    "user_id": "carol",
+    "action": "login",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.30",
+    "hour_of_day": 14,
+    "data_mb": 14.17,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-07T14:49:00",
+    "user_id": "alice",
+    "action": "email_sent",
+    "resource": "C:/HR/document.docx",
+    "source_ip": "192.168.1.10",
+    "hour_of_day": 14,
+    "data_mb": 38.43,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-07T14:49:00",
+    "user_id": "carol",
+    "action": "email_sent",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.30",
+    "hour_of_day": 14,
+    "data_mb": 14.09,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-07T15:03:00",
+    "user_id": "bob",
+    "action": "file_write",
+    "resource": "C:/Code/document.docx",
+    "source_ip": "192.168.1.20",
+    "hour_of_day": 15,
+    "data_mb": 221.29,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-07T15:34:00",
+    "user_id": "carol",
+    "action": "file_write",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.30",
+    "hour_of_day": 15,
+    "data_mb": 22.15,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-07T15:45:00",
+    "user_id": "carol",
+    "action": "email_sent",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.30",
+    "hour_of_day": 15,
+    "data_mb": 14.59,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-07T16:26:00",
+    "user_id": "bob",
+    "action": "file_write",
+    "resource": "C:/Docs/document.docx",
+    "source_ip": "192.168.1.20",
+    "hour_of_day": 16,
+    "data_mb": 107.71,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-07T17:30:00",
+    "user_id": "alice",
+    "action": "logout",
+    "resource": "C:/HR/document.docx",
+    "source_ip": "192.168.1.10",
+    "hour_of_day": 17,
+    "data_mb": 46.73,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-07T17:35:00",
+    "user_id": "bob",
+    "action": "file_read",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.20",
+    "hour_of_day": 17,
+    "data_mb": 128.22,
+    "is_working_hours": true,
+    "risk_score": 0,
+    "risk_reasons": []
+  },
+  {
+    "timestamp": "2026-06-07T18:41:00",
+    "user_id": "carol",
+    "action": "file_write",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.30",
+    "hour_of_day": 18,
+    "data_mb": 2.19,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-07T21:03:00",
+    "user_id": "alice",
+    "action": "file_write",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.10",
+    "hour_of_day": 21,
+    "data_mb": 35.69,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  },
+  {
+    "timestamp": "2026-06-07T22:56:00",
+    "user_id": "carol",
+    "action": "logout",
+    "resource": "C:/Shared/document.docx",
+    "source_ip": "192.168.1.30",
+    "hour_of_day": 22,
+    "data_mb": 6.88,
+    "is_working_hours": false,
+    "risk_score": 20,
+    "risk_reasons": [
+      "outside normal working hours"
+    ]
+  }
+]

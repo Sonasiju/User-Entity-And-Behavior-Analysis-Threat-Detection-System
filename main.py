@@ -20,7 +20,7 @@ from datetime import datetime
 
 import os
 # os → for checking if a file exists (os.path.exists)
-
+from database import init_db, save_prediction, get_stats, get_recent, clear_all
 
 # ── CREATE THE APP ──────────────────────────────────────────
 app = FastAPI(title="UEBA Threat Detection API", version="1.0")
@@ -47,6 +47,8 @@ else:
     print("⚠️ Model file not found")
 # After this block: model is either a trained IsolationForest object, or None
 
+# Add this line right after the model loading block
+init_db()
 
 # ── IN-MEMORY HISTORY ───────────────────────────────────────
 prediction_history = []
@@ -154,12 +156,12 @@ def home():
 
 @app.post("/predict", response_model=PredictionResponse)
 def predict(connection: ConnectionData):
-    # @app.post means this endpoint receives data (POST request)
-    # connection: ConnectionData → FastAPI automatically:
-    #   1. Reads the incoming JSON
-    #   2. Validates it against ConnectionData shape
-    #   3. Gives you a clean ConnectionData object if valid
-    #   4. Rejects with an error if invalid — before this function runs
+    if model is None:
+        raise HTTPException(status_code=503, detail="Model not loaded")
+    result = score_single_connection(connection)
+    save_prediction(connection, result)  # ← saves to database NOW
+    prediction_history.append(result.dict())  # keep list too for batch stats
+    return result
 
     if model is None:
         raise HTTPException(status_code=503, detail="Model not loaded")
@@ -198,9 +200,8 @@ def predict_batch(batch: BatchRequest):
 
 @app.get("/stats")
 def stats():
-    # Called by your dashboard to populate KPI cards
-    if not prediction_history:
-        return {"total_scored": 0, "threats_detected": 0, "avg_risk_score": 0}
+    # Now pulls from database instead of in-memory list
+    return get_stats()
 
     total   = len(prediction_history)
     threats = sum(1 for p in prediction_history if p["is_anomaly"])
@@ -216,9 +217,11 @@ def stats():
 
 @app.get("/history")
 def history(limit: int = 50):
-    # ?limit=50 is a query parameter
-    # visiting /history?limit=10 gives you the last 10 predictions
-    # the "= 50" part means 50 is the default if you don't specify
-    recent = prediction_history[-limit:]
-    # [-limit:] means "take the last N items from the list"
-    return {"count": len(recent), "predictions": recent}
+    # Now pulls from database — survives restarts
+    return {"predictions": get_recent(limit)}
+
+@app.delete("/history")
+def clear_history():
+    # Clears database — useful for demo resets
+    clear_all()
+    return {"message": "All predictions cleared from database"}
